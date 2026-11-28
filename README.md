@@ -2,7 +2,7 @@
 
 [![ExpiryRegister MCP connector](https://glama.ai/mcp/connectors/com.expiryregister/expiryregister/badges/score.svg)](https://glama.ai/mcp/connectors/com.expiryregister/expiryregister)
 
-**ExpiryRegister is a hosted register of business expiry and renewal dates** — certificates, licences, contracts, insurance policies, domains and subscriptions. Every date has a named owner who is emailed before it is due. If they do not acknowledge within 24 hours, the next contact is emailed, then the next, until someone does, and the acknowledgement is recorded. Connect it to Claude, ChatGPT, Claude Code, Cursor or VS Code and run the register by asking.
+**ExpiryRegister is a hosted register of business expiry and renewal dates** — subcontractor and vendor certificates of insurance (COIs), licenses, contracts, insurance policies, domains and subscriptions. Every date has a named owner who is emailed before it is due. If they do not acknowledge within 24 hours, the next contact is emailed, then the next, until someone does, and the acknowledgement is recorded. Connect it to Claude, ChatGPT, Claude Code, Cursor or VS Code and run the register by asking.
 
 - **Server URL:** `https://mcp.expiryregister.com/mcp` (remote, streamable HTTP, OAuth sign-in)
 - **Website:** https://expiryregister.com
@@ -74,8 +74,9 @@ Add to `.vscode/mcp.json` ([`configs/vscode.json`](configs/vscode.json)):
 
 ## Try these
 
-- "Add our public liability insurance, due 30 June 2027, owner sam@example.com, escalate to jo@example.com."
-- "What is due in the next 60 days, soonest first?"
+- "Add Acme Plumbing's general liability COI, expires 30 June 2027, owner office@acme.example.com, escalate to dana@example.com."
+- "Which subcontractor COIs expire in the next 60 days, soonest first?"
+- "Brightline sent their new workers' comp certificate. Renew it to 1 March 2028."
 - "Which items are awaiting acknowledgement?"
 - "Change the reminders for the ISO certificate to 60, 14 and 3 days before."
 - "The domain renewal is done. New due date is 1 March 2028."
