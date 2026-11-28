@@ -1,0 +1,52 @@
+{
+  "name": "expiryregister-mcp",
+  "version": "1.0.0",
+  "mcpName": "com.expiryregister/expiryregister",
+  "description": "ExpiryRegister MCP server for Claude Desktop, Cursor, VS Code and any stdio MCP client: business expiry and renewal dates with named owners and email reminders that escalate until someone acknowledges. Connects the hosted server with OAuth sign-in in the browser.",
+  "type": "module",
+  "bin": {
+    "expiryregister-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "mcp-remote": "0.16.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "expiry",
+    "expiration-reminder",
+    "renewal-reminders",
+    "certificate-tracking",
+    "license-tracking",
+    "compliance",
+    "reminders",
+    "escalation",
+    "claude",
+    "cursor"
+  ],
+  "homepage": "https://expiryregister.com/docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/expiryregister/expiryregister-mcp-server.git",
+    "directory": "npm"
+  },
+  "bugs": "https://github.com/expiryregister/expiryregister-mcp-server/issues",
+  "license": "MIT",
+  "author": "ExpiryRegister (https://expiryregister.com)"
+}
