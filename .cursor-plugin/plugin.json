@@ -1,0 +1,15 @@
+{
+  "name": "expiryregister",
+  "displayName": "ExpiryRegister",
+  "version": "1.0.0",
+  "description": "Business expiry and renewal dates with named owners and email reminders that escalate to the next contact until someone acknowledges. Connects the hosted ExpiryRegister MCP server (OAuth sign-in) and a skill for using it.",
+  "author": {
+    "name": "ExpiryRegister",
+    "email": "hello@expiryregister.com"
+  },
+  "homepage": "https://expiryregister.com",
+  "repository": "https://github.com/expiryregister/expiryregister-mcp-server",
+  "license": "MIT",
+  "keywords": ["mcp", "reminders", "compliance", "renewals", "expiry tracking", "certificates"],
+  "logo": "assets/logo.png"
+}
