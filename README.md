@@ -2,7 +2,7 @@
 
 [![ExpiryRegister MCP connector](https://glama.ai/mcp/connectors/com.expiryregister/expiryregister/badges/score.svg)](https://glama.ai/mcp/connectors/com.expiryregister/expiryregister)
 
-**ExpiryRegister is a hosted register of business expiry and renewal dates** — subcontractor and vendor certificates of insurance (COIs), licenses, contracts, insurance policies, domains and subscriptions. Every date has a named owner who is emailed before it is due. If they do not acknowledge within 24 hours, the next contact is emailed, then the next, until someone does, and the acknowledgement is recorded. Connect it to Claude, ChatGPT, Claude Code, Cursor or VS Code and run the register by asking.
+**ExpiryRegister is a hosted register of business expiry and renewal dates** — subcontractor and vendor certificates of insurance (COIs), licenses, contracts, insurance policies, domains and subscriptions. Every date has a named owner who is emailed before it is due. If they do not acknowledge within 24 hours, the next contact is emailed, then the next, until someone does, and the acknowledgement is recorded. Connect it to Claude, ChatGPT, Claude Code, Kiro, Cursor or VS Code and run the register by asking.
 
 - **Server URL:** `https://mcp.expiryregister.com/mcp` (remote, streamable HTTP, OAuth sign-in)
 - **Website:** https://expiryregister.com
@@ -17,7 +17,7 @@
 | Path | What it is |
 |---|---|
 | [`mcp.json`](mcp.json) | The server entry for clients that read an `mcpServers` file |
-| [`configs/`](configs) | Configs for Claude Code, Cursor and VS Code |
+| [`configs/`](configs) | Configs for Claude Code, Kiro, Cursor and VS Code |
 | [`examples/curl/mcp-discovery.sh`](examples/curl/mcp-discovery.sh) | Walks the OAuth discovery: 401, protected-resource metadata, authorization-server metadata. No account needed |
 | [`glama.json`](glama.json) | Maintainer file for the Glama directory |
 
@@ -42,6 +42,24 @@ claude mcp add --transport http expiryregister https://mcp.expiryregister.com/mc
 ```
 
 Then run `/mcp` inside Claude Code and choose **expiryregister** to sign in. Same as [`configs/claude-code.sh`](configs/claude-code.sh).
+
+### Kiro
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=expiryregister&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.expiryregister.com%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
+One click opens Kiro with the server filled in. Or add to `~/.kiro/settings/mcp.json` or the workspace's `.kiro/settings/mcp.json` ([`configs/kiro.json`](configs/kiro.json)):
+
+```json
+{
+  "mcpServers": {
+    "expiryregister": {
+      "url": "https://mcp.expiryregister.com/mcp"
+    }
+  }
+}
+```
+
+Kiro opens the sign-in in your browser the first time it connects.
 
 ### Cursor
 
