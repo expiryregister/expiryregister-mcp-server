@@ -1,5 +1,7 @@
 # ExpiryRegister MCP server: renewal reminders that escalate until someone acknowledges
 
+[![ExpiryRegister MCP connector](https://glama.ai/mcp/connectors/com.expiryregister/expiryregister/badges/score.svg)](https://glama.ai/mcp/connectors/com.expiryregister/expiryregister)
+
 **ExpiryRegister is a hosted register of business expiry and renewal dates** — certificates, licences, contracts, insurance policies, domains and subscriptions. Every date has a named owner who is emailed before it is due. If they do not acknowledge within 24 hours, the next contact is emailed, then the next, until someone does, and the acknowledgement is recorded. Connect it to Claude, ChatGPT, Claude Code, Cursor or VS Code and run the register by asking.
 
 - **Server URL:** `https://mcp.expiryregister.com/mcp` (remote, streamable HTTP, OAuth sign-in)
