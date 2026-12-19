@@ -2,7 +2,7 @@
   "name": "expiryregister-mcp",
   "version": "1.0.1",
   "mcpName": "com.expiryregister/expiryregister",
-  "description": "ExpiryRegister MCP server for Claude Desktop, Cursor, VS Code and any stdio MCP client: business expiry and renewal dates with named owners and email reminders that escalate until someone acknowledges. Connects the hosted server with OAuth sign-in in the browser.",
+  "description": "Track subcontractor COIs and licenses, request renewal PDFs by email and alert a backup after 24 hours without acknowledgment. Connect a stdio MCP client to the hosted ExpiryRegister server.",
   "type": "module",
   "bin": {
     "expiryregister-mcp": "dist/index.js"
@@ -29,6 +29,10 @@
     "mcp",
     "mcp-server",
     "model-context-protocol",
+    "coi-tracking",
+    "certificate-of-insurance",
+    "subcontractors",
+    "contractor-license-renewal",
     "expiry",
     "expiration-reminder",
     "renewal-reminders",

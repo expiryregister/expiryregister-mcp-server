@@ -1,6 +1,10 @@
 # expiryregister-mcp
 
-Use this launcher to connect a stdio client to [ExpiryRegister](https://expiryregister.com/coi-tracking). Track subcontractor insurance certificates and licenses, import spreadsheet rows and email a backup after 24 hours without acknowledgment.
+Small general contractors can use [ExpiryRegister](https://expiryregister.com/coi-tracking) to track subcontractor certificates of insurance (COIs) and licenses. Import one spreadsheet row per policy or license. Name the subcontractor’s office as the owner and your project manager as the backup. After 24 hours without acknowledgment, ExpiryRegister emails the backup.
+
+Include “COI” in the description to request a renewal PDF by email 60, 30 and 7 days before expiration by default. Subcontractors upload the PDF from the email link without signing in. Your office reviews the certificate and confirms or enters the date in the web app. License reminders follow the account schedule, initially 90, 30, 7 and 1 days before expiration.
+
+## Connect a stdio MCP client
 
 Most clients (Claude, ChatGPT, Cursor, VS Code, Claude Code) connect to the remote server directly at `https://mcp.expiryregister.com/mcp`; see the [docs](https://expiryregister.com/docs). Use this package only for clients that run local stdio servers. It starts [`mcp-remote`](https://www.npmjs.com/package/mcp-remote) against the hosted server, and the first run opens your browser to sign in with OAuth.
 

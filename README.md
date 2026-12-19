@@ -93,6 +93,10 @@ Add to `.vscode/mcp.json` ([`configs/vscode.json`](configs/vscode.json)):
 }
 ```
 
+## Request a renewal PDF
+
+Give the subcontractor’s office the owner role on a row such as “Acme Plumbing COI”. The reminder email includes a link to upload the renewed certificate without signing in. If nobody acknowledges within 24 hours, ExpiryRegister emails the next contact. Your office reviews the PDF and coverage in the web app, checks or enters the expiration date and accepts the renewal.
+
 ## Try these
 
 - "Add Acme Plumbing's general liability COI, expires 30 June 2027, owner office@acme.example.com, escalate to dana@example.com."
@@ -129,11 +133,10 @@ Reminders go out on schedule whether or not anyone is in a chat. The people bein
 - Every reminder names your organisation and carries a "stop emailing me" link.
 - The account owner gets a weekly digest on Mondays: what is overdue, what nobody has acknowledged, and what is due in the next 30 days.
 
-## Limits and what it does not do
+## Plan limits
 
 - Free accounts cover 15 items, 3 people including you and 20 emails per day. Other recipients confirm by email before reminders begin.
-- Paid accounts cover 150 items, 25 distinct email addresses including backups on file and emailed over any 30 days, and 200 reminder emails per day.
-- Subcontractors can return a renewal PDF from a COI reminder without signing in. The office reviews the date in the web app. Scans may require manual entry. The assistant tools do not handle PDFs. Coverage verification, SMS, calendar sync and single sign-on are unavailable.
+- Paid accounts cover 150 items, 25 distinct email addresses including backups on file and emailed over any 30 days, and 200 reminder emails per day. Pay $29 when you subscribe and monthly until you cancel in Billing.
 
 ## Support and privacy
 
