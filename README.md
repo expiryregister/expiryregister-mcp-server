@@ -1,14 +1,15 @@
-# ExpiryRegister MCP server: renewal reminders that escalate until someone acknowledges
+# ExpiryRegister MCP server for subcontractor COIs and licenses
 
 [![ExpiryRegister MCP connector](https://glama.ai/mcp/connectors/com.expiryregister/expiryregister/badges/score.svg)](https://glama.ai/mcp/connectors/com.expiryregister/expiryregister)
 
-**ExpiryRegister is a hosted register of business expiry and renewal dates** — subcontractor and vendor certificates of insurance (COIs), licenses, contracts, insurance policies, domains and subscriptions. Every date has a named owner who is emailed before it is due. If they do not acknowledge within 24 hours, the next contact is emailed, then the next, until someone does, and the acknowledgement is recorded. Connect it to Claude, ChatGPT, Claude Code, Kiro, Cursor or VS Code and run the register by asking.
+[ExpiryRegister](https://expiryregister.com/coi-tracking) helps small US general contractors track insurance certificates and licenses for 10 to 20 subcontractors. Start with a [spreadsheet](https://expiryregister.com/coi-tracking-spreadsheet-template). Give each policy or license its own date and name a project manager to take over if the subcontractor does not respond. For 12 subcontractors with one COI and one license each, that’s 24 dates and 13 email addresses including one shared backup.
 
 - **Server URL:** `https://mcp.expiryregister.com/mcp` (remote, streamable HTTP, OAuth sign-in)
 - **Website:** https://expiryregister.com
 - **Docs:** https://expiryregister.com/docs
 - **Claude directory:** https://claude.ai/directory/expiryregister
-- **Pricing:** $9 a month for 150 tracked items, after a 7-day free trial that needs a card. The card is charged $9 when the trial ends, then every month, unless you cancel first; cancel any time from Billing in your account. Try the reminder timeline without signing in on the home page. https://expiryregister.com/pricing
+- **ChatGPT directory:** https://chatgpt.com/plugins/plugin_asdk_app_6b074483eb588191ba362d8b05a34379
+- **[Pricing](https://expiryregister.com/pricing)** Start free without a card. Pay $29 when you subscribe and monthly until you cancel in Billing.
 
 > The server runs at the URL above, so there is nothing to install or build. This repository holds the client configs and a small script that shows how a client finds the sign-in.
 
@@ -33,7 +34,9 @@ You need an ExpiryRegister account (sign up at https://expiryregister.com). Your
 
 ### ChatGPT
 
-On the web: Plugins → **+** → **Add custom MCP server**. Name it ExpiryRegister, enter `https://mcp.expiryregister.com/mcp`, choose **OAuth**, confirm the warning, then **Create as a plugin**. Sign in and allow the connection. In a chat, type `@` and pick ExpiryRegister. OpenAI decides which plans may add custom servers.
+Open the [ChatGPT plugin](https://chatgpt.com/plugins/plugin_asdk_app_6b074483eb588191ba362d8b05a34379), sign in to ExpiryRegister and approve access.
+
+For manual setup on the web, choose Plugins → **+** → **Add custom MCP server**. Name it ExpiryRegister, enter `https://mcp.expiryregister.com/mcp`, choose **OAuth**, confirm the warning, then **Create as a plugin**. Sign in and allow the connection. In a chat, type `@` and pick ExpiryRegister. OpenAI decides which plans may add custom servers.
 
 ### Claude Code
 
@@ -112,24 +115,25 @@ Add to `.vscode/mcp.json` ([`configs/vscode.json`](configs/vscode.json)):
 | `list_items` | List items by due window, owner or status (upcoming, awaiting acknowledgement, acknowledged, overdue) |
 | `set_reminder_schedule` | Set the reminder days, for the account or one item |
 | `set_escalation_contacts` | Set who is emailed next, in order, for the account or one item |
-| `acknowledge_item` | Record that you have seen a reminder; escalation stops |
+| `acknowledge_item` | End the current reminder round by acknowledging it |
 | `renew_item` | Record a renewal with its new due date; reminders start again |
 | `get_item_history` | Show reminders sent, escalations, acknowledgements and renewals |
-| `import_items` | Add up to 150 items from pasted spreadsheet rows |
+| `import_items` | Import pasted rows up to the number of open slots in your register |
 
 Reminders go out on schedule whether or not anyone is in a chat. The people being reminded need no account: they acknowledge from a link in the email.
 
 ## How reminders work
 
-- Reminders go to the owner 90, 30, 7 and 1 days before the due date by default, from 08:00 UTC. Change the schedule for the account or for one item (up to 8 reminder days, at most 365 days before).
+- Include COI or certificate of insurance in the description for reminder emails 60, 30 and 7 days before expiration. Other dates use the account schedule, initially 90, 30, 7 and 1 days before. You can override each item's schedule. Reminders start at 08:00 UTC.
 - If the owner does not acknowledge within 24 hours, the next escalation contact is emailed, one every 24 hours, up to 5 contacts per item.
 - Every reminder names your organisation and carries a "stop emailing me" link.
 - The account owner gets a weekly digest on Mondays: what is overdue, what nobody has acknowledged, and what is due in the next 30 days.
 
 ## Limits and what it does not do
 
-- 150 tracked items, 25 recipient addresses, 25 different people emailed in any 30 days (10 during the trial) and 200 reminder emails a day (50 during the trial).
-- It tracks descriptions, dates and email addresses and sends email. It does not store documents, send SMS, sync to a calendar, or offer single sign-on.
+- Free accounts cover 15 items, 3 people including you and 20 emails per day. Other recipients confirm by email before reminders begin.
+- Paid accounts cover 150 items, 25 distinct email addresses including backups on file and emailed over any 30 days, and 200 reminder emails per day.
+- Subcontractors can return a renewal PDF from a COI reminder without signing in. The office reviews the date in the web app. Scans may require manual entry. The assistant tools do not handle PDFs. Coverage verification, SMS, calendar sync and single sign-on are unavailable.
 
 ## Support and privacy
 

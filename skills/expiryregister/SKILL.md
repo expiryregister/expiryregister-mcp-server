@@ -1,13 +1,15 @@
 ---
 name: expiryregister
-description: Keep a register of business expiry and renewal dates (certificates, licences, contracts, insurance, domains) with named owners and email reminders that escalate to the next contact until someone acknowledges. Uses the hosted ExpiryRegister MCP server.
-version: 1.0.0
+description: Track subcontractor certificates of insurance and licenses, import spreadsheet rows and escalate unanswered reminders to a backup through the hosted ExpiryRegister MCP server.
+version: 1.0.1
 homepage: https://expiryregister.com
 ---
 
 # ExpiryRegister
 
-ExpiryRegister is a hosted register of business expiry and renewal dates. Every item has a description, a due date, a named owner and optional escalation contacts. The owner is emailed before the date (90, 30, 7 and 1 days before by default). If nobody acknowledges within 24 hours, the next contact is emailed, then the next, until someone does, and the acknowledgement is recorded. Reminders are sent by the service on schedule, whether or not an agent is running.
+ExpiryRegister helps small US general contractors track insurance certificates and licenses for 10 to 20 subcontractors. Use a separate item for each policy date. Include COI or certificate of insurance in the description for reminders 60, 30 and 7 days before expiration. Other items follow the account schedule, initially 90, 30, 7 and 1 days before expiration. You can override a schedule for one item.
+
+The service emails the next backup after 24 hours without acknowledgment. Acknowledgment ends one round. Record a renewal to restart reminders for a new date. Subcontractors can return a PDF from the reminder link without signing in. Your office checks the date in the web app. The tools do not process PDFs or verify coverage.
 
 ## Connect
 
@@ -43,7 +45,7 @@ Use it when the user wants to track when something expires or renews and make su
 | `update_item` | Correct a description, due date or owner |
 | `set_reminder_schedule` | Set reminder days for one item or for the whole account |
 | `set_escalation_contacts` | Set who is emailed next, in order, for one item or for the account |
-| `acknowledge_item` | Record that the user has seen the reminder; escalation stops |
+| `acknowledge_item` | Record that the user has seen the reminder and stop the current round |
 | `renew_item` | Record a renewal with the new due date; reminders restart |
 | `get_item_history` | Show reminders sent, escalations, acknowledgements and renewals |
 | `remove_item` | Delete an item and its history (cannot be undone) |

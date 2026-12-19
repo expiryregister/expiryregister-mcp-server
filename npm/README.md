@@ -1,6 +1,6 @@
 # expiryregister-mcp
 
-Stdio launcher for the hosted [ExpiryRegister](https://expiryregister.com) MCP server: a register of business expiry and renewal dates where every date has a named owner who is emailed before it is due, and the next contact is emailed until someone acknowledges.
+Use this launcher to connect a stdio client to [ExpiryRegister](https://expiryregister.com/coi-tracking). Track subcontractor insurance certificates and licenses, import spreadsheet rows and email a backup after 24 hours without acknowledgment.
 
 Most clients (Claude, ChatGPT, Cursor, VS Code, Claude Code) connect to the remote server directly at `https://mcp.expiryregister.com/mcp`; see the [docs](https://expiryregister.com/docs). Use this package only for clients that run local stdio servers. It starts [`mcp-remote`](https://www.npmjs.com/package/mcp-remote) against the hosted server, and the first run opens your browser to sign in with OAuth.
 
@@ -15,6 +15,6 @@ Most clients (Claude, ChatGPT, Cursor, VS Code, Claude Code) connect to the remo
 }
 ```
 
-Needs Node.js 20 or later and an ExpiryRegister account ($9 a month for 150 tracked items, after a 7-day free trial that needs a card; the card is charged when the trial ends unless you cancel from Billing in your account).
+Requires Node.js 20 or later and an ExpiryRegister account. [Start free](https://expiryregister.com/pricing) without a card for 15 dates, 3 people including you and 20 emails per day. Other recipients confirm by email first. The paid plan covers 150 dates, 25 distinct addresses including backups in any 30 days and 200 reminder emails per day. Pay $29 when you subscribe and monthly until you cancel in Billing.
 
 Source: https://github.com/expiryregister/expiryregister-mcp-server/tree/main/npm. Support: hello@expiryregister.com.

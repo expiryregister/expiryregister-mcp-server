@@ -1,6 +1,6 @@
 {
   "name": "expiryregister-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "mcpName": "com.expiryregister/expiryregister",
   "description": "ExpiryRegister MCP server for Claude Desktop, Cursor, VS Code and any stdio MCP client: business expiry and renewal dates with named owners and email reminders that escalate until someone acknowledges. Connects the hosted server with OAuth sign-in in the browser.",
   "type": "module",
