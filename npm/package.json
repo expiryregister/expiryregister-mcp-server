@@ -1,6 +1,6 @@
 {
   "name": "expiryregister-mcp",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "mcpName": "com.expiryregister/expiryregister",
   "description": "Track subcontractor COIs and licenses, request renewal PDFs by email and alert a backup after 24 hours without acknowledgment. Connect a stdio MCP client to the hosted ExpiryRegister server.",
   "type": "module",
@@ -44,7 +44,7 @@
     "claude",
     "cursor"
   ],
-  "homepage": "https://expiryregister.com/docs",
+  "homepage": "https://expiryregister.com",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/expiryregister/expiryregister-mcp-server.git",

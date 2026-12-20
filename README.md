@@ -2,7 +2,7 @@
 
 [![ExpiryRegister MCP connector](https://glama.ai/mcp/connectors/com.expiryregister/expiryregister/badges/score.svg)](https://glama.ai/mcp/connectors/com.expiryregister/expiryregister)
 
-[ExpiryRegister](https://expiryregister.com/coi-tracking) helps small US general contractors track insurance certificates and licenses for 10 to 20 subcontractors. Start with a [spreadsheet](https://expiryregister.com/coi-tracking-spreadsheet-template). Give each policy or license its own date and name a project manager to take over if the subcontractor does not respond. For 12 subcontractors with one COI and one license each, that’s 24 dates and 13 email addresses including one shared backup.
+[ExpiryRegister](https://expiryregister.com) helps small US general contractors track insurance certificates and licenses for 10 to 20 subcontractors. Start with your spreadsheet. Give each policy or license its own date and name a project manager to take over if the subcontractor does not respond. For 12 subcontractors with one COI and one license each, that’s 24 dates and 13 email addresses including one shared backup.
 
 - **Server URL:** `https://mcp.expiryregister.com/mcp` (remote, streamable HTTP, OAuth sign-in)
 - **Website:** https://expiryregister.com

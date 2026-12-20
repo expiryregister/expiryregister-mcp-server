@@ -1,6 +1,6 @@
 # expiryregister-mcp
 
-Small general contractors can use [ExpiryRegister](https://expiryregister.com/coi-tracking) to track subcontractor certificates of insurance (COIs) and licenses. Import one spreadsheet row per policy or license. Name the subcontractor’s office as the owner and your project manager as the backup. After 24 hours without acknowledgment, ExpiryRegister emails the backup.
+Small general contractors can use [ExpiryRegister](https://expiryregister.com) to track subcontractor certificates of insurance (COIs) and licenses. Import one spreadsheet row per policy or license. Name the subcontractor’s office as the owner and your project manager as the backup. After 24 hours without acknowledgment, ExpiryRegister emails the backup.
 
 Include “COI” in the description to request a renewal PDF by email 60, 30 and 7 days before expiration by default. Subcontractors upload the PDF from the email link without signing in. Your office reviews the certificate and confirms or enters the date in the web app. License reminders follow the account schedule, initially 90, 30, 7 and 1 days before expiration.
 
