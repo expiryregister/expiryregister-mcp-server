@@ -21,6 +21,7 @@
 | [`configs/`](configs) | Configs for Claude Code, Kiro, Cursor and VS Code |
 | [`plugin.json`](plugin.json), [`skills/`](skills) | Agent Plugins package for Hermes, Kiro and other clients that read the format |
 | [`gemini-extension.json`](gemini-extension.json) | Gemini CLI extension |
+| [`.grok-plugin/`](.grok-plugin), [`.mcp.json`](.mcp.json) | Grok Build plugin |
 | [`dev.kiro/`](dev.kiro) | Overview Kiro shows when the power is active |
 | [`examples/curl/mcp-discovery.sh`](examples/curl/mcp-discovery.sh) | Walks the OAuth discovery: 401, protected-resource metadata, authorization-server metadata. No account needed |
 | [`glama.json`](glama.json) | Maintainer file for the Glama directory |

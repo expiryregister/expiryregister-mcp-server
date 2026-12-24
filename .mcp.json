@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "expiryregister": {
+      "type": "http",
+      "url": "https://mcp.expiryregister.com/mcp"
+    }
+  }
+}
