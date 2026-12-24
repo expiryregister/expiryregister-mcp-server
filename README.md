@@ -19,6 +19,9 @@
 |---|---|
 | [`mcp.json`](mcp.json) | The server entry for clients that read an `mcpServers` file |
 | [`configs/`](configs) | Configs for Claude Code, Kiro, Cursor and VS Code |
+| [`plugin.json`](plugin.json), [`skills/`](skills) | Agent Plugins package for Hermes, Kiro and other clients that read the format |
+| [`gemini-extension.json`](gemini-extension.json) | Gemini CLI extension |
+| [`dev.kiro/`](dev.kiro) | Overview Kiro shows when the power is active |
 | [`examples/curl/mcp-discovery.sh`](examples/curl/mcp-discovery.sh) | Walks the OAuth discovery: 401, protected-resource metadata, authorization-server metadata. No account needed |
 | [`glama.json`](glama.json) | Maintainer file for the Glama directory |
 
@@ -63,6 +66,33 @@ One click opens Kiro with the server filled in. Or add to `~/.kiro/settings/mcp.
 ```
 
 Kiro opens the sign-in in your browser the first time it connects.
+
+This repository is also a Kiro power. In the Powers panel choose **Add Custom Power**, then **Import power from a repository URL**, and paste `https://github.com/expiryregister/expiryregister-mcp-server`.
+
+### Gemini CLI
+
+```sh
+gemini extensions install https://github.com/expiryregister/expiryregister-mcp-server
+```
+
+Start Gemini CLI and run `/mcp auth expiryregister` to sign in.
+
+### Hermes Agent
+
+```sh
+hermes plugins install expiryregister/expiryregister-mcp-server --enable
+hermes mcp login expiryregister
+```
+
+The package marks the server `untrusted`, so Hermes asks you before its tools run. Calls are refused in cron and other unattended runs, where nobody can answer.
+
+### Agent skill
+
+```sh
+npx skills add expiryregister/expiryregister-mcp-server
+```
+
+The skill explains when to use each tool. Connect the MCP server as well, because the skill has no tools of its own.
 
 ### Cursor
 
@@ -137,6 +167,16 @@ Reminders go out on schedule whether or not anyone is in a chat. The people bein
 
 - Free accounts cover 15 items, 3 people including you and 20 emails per day. Other recipients confirm by email before reminders begin.
 - Paid accounts cover 150 items, 25 distinct email addresses including backups on file and emailed over any 30 days, and 200 reminder emails per day. Pay $29 when you subscribe and monthly until you cancel in Billing.
+
+## What the plugin does with your data
+
+- The plugin loads one server address and one skill. It runs no code and has no telemetry, background process or self-update.
+- Every tool call goes to `https://mcp.expiryregister.com/mcp`. ExpiryRegister stores the descriptions, dates, names and email addresses you add, and the reminder history.
+- Your assistant's model provider sees what the tools return.
+- You sign in with OAuth in your browser. Your client stores the token.
+- Eight of the eleven tools change your register. `remove_item` permanently deletes an item and its history.
+- Adding an item means ExpiryRegister later emails the people you name. Every reminder carries a "stop emailing me" link.
+- The server provides the tool list, so a pinned commit of this repository does not cover it.
 
 ## Support and privacy
 

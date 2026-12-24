@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "expiryregister",
+  "version": "1.1.0",
+  "description": "Track subcontractor insurance certificates, licenses and other renewal dates. A named person gets the reminder emails, and a backup is emailed if nobody acknowledges within 24 hours.",
+  "author": {
+    "name": "ExpiryRegister",
+    "email": "hello@expiryregister.com",
+    "url": "https://expiryregister.com"
+  },
+  "homepage": "https://expiryregister.com",
+  "repository": "https://github.com/expiryregister/expiryregister-mcp-server",
+  "license": "MIT",
+  "keywords": ["certificate of insurance", "COI tracking", "subcontractor compliance", "license renewal", "expiration dates", "renewal reminders", "expiry tracking"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "expiryregister": { "trust": "untrusted" }
+      }
+    }
+  }
+}
