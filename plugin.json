@@ -8,7 +8,7 @@
     "email": "hello@expiryregister.com",
     "url": "https://expiryregister.com"
   },
-  "homepage": "https://expiryregister.com",
+  "homepage": "https://expiryregister.com/?ref=agent-plugin",
   "repository": "https://github.com/expiryregister/expiryregister-mcp-server",
   "license": "MIT",
   "keywords": ["certificate of insurance", "COI tracking", "subcontractor compliance", "license renewal", "expiration dates", "renewal reminders", "expiry tracking"],

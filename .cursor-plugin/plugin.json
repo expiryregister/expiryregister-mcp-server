@@ -7,7 +7,7 @@
     "name": "ExpiryRegister",
     "email": "hello@expiryregister.com"
   },
-  "homepage": "https://expiryregister.com",
+  "homepage": "https://expiryregister.com/?ref=cursor-marketplace",
   "repository": "https://github.com/expiryregister/expiryregister-mcp-server",
   "license": "MIT",
   "keywords": ["mcp", "reminders", "compliance", "renewals", "expiry tracking", "certificates"],

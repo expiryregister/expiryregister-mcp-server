@@ -2,14 +2,14 @@
 
 [![ExpiryRegister MCP connector](https://glama.ai/mcp/connectors/com.expiryregister/expiryregister/badges/score.svg)](https://glama.ai/mcp/connectors/com.expiryregister/expiryregister)
 
-[ExpiryRegister](https://expiryregister.com) helps small US general contractors track insurance certificates and licenses for 10 to 20 subcontractors. Start with your spreadsheet. Give each policy or license its own date and name a project manager to take over if the subcontractor does not respond. For 12 subcontractors with one COI and one license each, that’s 24 dates and 13 email addresses including one shared backup.
+[ExpiryRegister](https://expiryregister.com/?ref=github) helps small US general contractors track insurance certificates and licenses for 10 to 20 subcontractors. Start with your spreadsheet. Give each policy or license its own date and name a project manager to take over if the subcontractor does not respond. For 12 subcontractors with one COI and one license each, that’s 24 dates and 13 email addresses including one shared backup.
 
 - **Server URL:** `https://mcp.expiryregister.com/mcp` (remote, streamable HTTP, OAuth sign-in)
-- **Website:** https://expiryregister.com
-- **Docs:** https://expiryregister.com/docs
+- **Website:** https://expiryregister.com/?ref=github
+- **Docs:** https://expiryregister.com/docs?ref=github
 - **Claude directory:** https://claude.ai/directory/expiryregister
 - **ChatGPT directory:** https://chatgpt.com/plugins/plugin_asdk_app_6b074483eb588191ba362d8b05a34379
-- **[Pricing](https://expiryregister.com/pricing)** Start free without a card. Pay $29 when you subscribe and monthly until you cancel in Billing.
+- **[Pricing](https://expiryregister.com/pricing?ref=github)** Start free without a card. Pay $29 when you subscribe and monthly until you cancel in Billing.
 
 > The server runs at the URL above, so there is nothing to install or build. This repository holds the client configs and a small script that shows how a client finds the sign-in.
 
@@ -28,7 +28,7 @@
 
 ## Connect
 
-You need an ExpiryRegister account (sign up at https://expiryregister.com). Your assistant signs in with OAuth in your browser and never sees a password or key. You approve three scopes: see whether the account is ready, read your items, and change them.
+You need an ExpiryRegister account (sign up at https://expiryregister.com/?ref=github). Your assistant signs in with OAuth in your browser and never sees a password or key. You approve three scopes: see whether the account is ready, read your items, and change them.
 
 ### Claude (claude.ai, Claude Desktop, mobile)
 

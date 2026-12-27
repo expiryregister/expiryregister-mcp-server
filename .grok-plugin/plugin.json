@@ -7,7 +7,7 @@
     "email": "hello@expiryregister.com",
     "url": "https://expiryregister.com"
   },
-  "homepage": "https://expiryregister.com",
+  "homepage": "https://expiryregister.com/?ref=grok-marketplace",
   "repository": "https://github.com/expiryregister/expiryregister-mcp-server",
   "license": "MIT",
   "keywords": ["expiryregister", "expiryregister reminders", "expiryregister coi"]

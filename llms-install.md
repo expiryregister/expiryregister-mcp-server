@@ -37,4 +37,4 @@ Then ask: "Add the general liability certificate for Acme Plumbing, due 14 March
 
 Finally ask: "List my ExpiryRegister items due in the next 90 days."
 
-The full tool list is in [README.md](README.md). Documentation: https://expiryregister.com/docs. Support: hello@expiryregister.com.
+The full tool list is in [README.md](README.md). Documentation: https://expiryregister.com/docs?ref=github. Support: hello@expiryregister.com.

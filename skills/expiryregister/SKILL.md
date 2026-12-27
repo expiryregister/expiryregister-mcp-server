@@ -2,7 +2,7 @@
 name: expiryregister
 description: Track subcontractor certificates of insurance and licenses, import spreadsheet rows and escalate unanswered reminders to a backup through the hosted ExpiryRegister MCP server.
 version: 1.0.1
-homepage: https://expiryregister.com
+homepage: https://expiryregister.com/?ref=agent-skill
 ---
 
 # ExpiryRegister
@@ -28,7 +28,7 @@ Add the remote MCP server and sign in with OAuth in the browser when the client 
 }
 ```
 
-The user needs an ExpiryRegister account (https://expiryregister.com). If `get_account_status` says the account needs setting up, send the user to the account page it returns; do not try to set it up for them.
+The user needs an ExpiryRegister account (https://expiryregister.com/?ref=agent-skill). If `get_account_status` says the account needs setting up, send the user to the account page it returns; do not try to set it up for them.
 
 ## When to use it
 
@@ -57,4 +57,4 @@ Use it when the user wants to track when something expires or renews and make su
 - Only call `acknowledge_item` when the user says they have seen the reminder and are dealing with it.
 - Confirm before `remove_item`; it deletes the history too.
 
-Docs: https://expiryregister.com/docs. Support: hello@expiryregister.com.
+Docs: https://expiryregister.com/docs?ref=agent-skill. Support: hello@expiryregister.com.

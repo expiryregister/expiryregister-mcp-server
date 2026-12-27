@@ -44,7 +44,7 @@
     "claude",
     "cursor"
   ],
-  "homepage": "https://expiryregister.com",
+  "homepage": "https://expiryregister.com/?ref=npm",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/expiryregister/expiryregister-mcp-server.git",
