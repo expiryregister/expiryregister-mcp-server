@@ -1,6 +1,6 @@
 {
   "name": "expiryregister",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Track subcontractor insurance certificates, licenses and other renewal dates, with email reminders that move to a backup when nobody acknowledges.",
   "mcpServers": {
     "expiryregister": {

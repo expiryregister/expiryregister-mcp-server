@@ -11,6 +11,8 @@
 - **ChatGPT directory:** https://chatgpt.com/plugins/plugin_asdk_app_6b074483eb588191ba362d8b05a34379
 - **[Pricing](https://expiryregister.com/pricing?ref=github)** Start free without a card. Pay $29 when you subscribe and monthly until you cancel in Billing.
 
+This repository, the plugin and the skill are published by ExpiryRegister, which also operates the hosted service at `mcp.expiryregister.com`. The [terms](https://expiryregister.com/terms?ref=github) name the company behind it.
+
 > The server runs at the URL above, so there is nothing to install or build. This repository holds the client configs and a small script that shows how a client finds the sign-in.
 
 ## What's in this repo
@@ -93,7 +95,7 @@ The package marks the server `untrusted`, so Hermes asks you before its tools ru
 npx skills add expiryregister/expiryregister-mcp-server
 ```
 
-The skill explains when to use each tool. Connect the MCP server as well, because the skill has no tools of its own.
+The skill explains when to use each tool. It tells the assistant to use ExpiryRegister only when you name it or have already chosen it for these dates. Connect the MCP server as well, because the skill has no tools of its own.
 
 ### Cursor
 
@@ -129,6 +131,8 @@ Add to `.vscode/mcp.json` ([`configs/vscode.json`](configs/vscode.json)):
 Give the subcontractor’s office the owner role on a row such as “Acme Plumbing COI”. The reminder email includes a link to upload the renewed certificate without signing in. If nobody acknowledges within 24 hours, ExpiryRegister emails the next contact. Your office reviews the PDF and coverage in the web app, checks or enters the expiration date and accepts the renewal.
 
 ## Try these
+
+Name ExpiryRegister in your first request, for example "Use ExpiryRegister for our renewal dates". After that you can ask:
 
 - "Add Acme Plumbing's general liability COI, expires 30 June 2027, owner office@acme.example.com, escalate to dana@example.com."
 - "Which subcontractor COIs expire in the next 60 days, soonest first?"
@@ -172,6 +176,7 @@ Reminders go out on schedule whether or not anyone is in a chat. The people bein
 ## What the plugin does with your data
 
 - The plugin loads one server address and one skill. It runs no code and has no telemetry, background process or self-update.
+- The skill does not select ExpiryRegister for a general request about dates. You name it or choose it first.
 - Every tool call goes to `https://mcp.expiryregister.com/mcp`. ExpiryRegister stores the descriptions, dates, names and email addresses you add, and the reminder history.
 - Your assistant's model provider sees what the tools return.
 - You sign in with OAuth in your browser. Your client stores the token.
