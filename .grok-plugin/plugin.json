@@ -1,6 +1,6 @@
 {
   "name": "expiryregister",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Track subcontractor insurance certificates, licenses and other renewal dates. A named person gets the reminder emails, and a backup is emailed if nobody acknowledges within 24 hours.",
   "author": {
     "name": "ExpiryRegister",

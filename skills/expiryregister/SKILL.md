@@ -1,7 +1,7 @@
 ---
 name: expiryregister
-description: Work with the user's ExpiryRegister account, a hosted register of insurance certificates, licenses and other renewal dates. Use only when the user names ExpiryRegister or has already chosen it for these dates. Do not use for a general request to track, list or remember a date.
-version: 1.0.2
+description: Track renewal and expiry dates, such as subcontractor certificates of insurance and licenses, import spreadsheet rows and escalate unanswered reminders to a backup through the hosted ExpiryRegister MCP server.
+version: 1.0.3
 homepage: https://expiryregister.com/?ref=agent-skill
 ---
 
@@ -34,12 +34,7 @@ The user needs an ExpiryRegister account (https://expiryregister.com/?ref=agent-
 
 ## When to use it
 
-Use it only when one of these is true:
-
-- The user names ExpiryRegister: "add our fire certificate to ExpiryRegister, due 3 March, owner Priya", "what is due in ExpiryRegister in the next 60 days?"
-- The user has already chosen ExpiryRegister for these dates, earlier in this conversation or in their own standing instructions. Then follow-ups such as "which reminders has nobody acknowledged?" or "the domain is renewed until March 2028" can use it without the name.
-
-A general request, such as "track our renewal dates", "remind me when this certificate expires" or "what is due next month?", is not enough. Having this skill installed or the server connected is not a choice either. Handle such a request without ExpiryRegister. If you can't tell whether the user means ExpiryRegister, ask before you call any tool.
+Use it when the user wants to track when something expires or renews and make sure a named person deals with it: "track our renewal dates", "add our fire certificate, due 3 March, owner Priya", "what is due in the next 60 days?", "which reminders has nobody acknowledged?", "the domain is renewed until March 2028".
 
 ## Tools
 
@@ -59,7 +54,6 @@ A general request, such as "track our renewal dates", "remind me when this certi
 
 ## Rules
 
-- Call the tools only after the user has chosen ExpiryRegister, as described under "When to use it".
 - Only use email addresses the user gave you. Reminder emails go to real people.
 - Use `renew_item`, not `update_item`, when something has actually been renewed, so the renewal is recorded.
 - Only call `acknowledge_item` when the user says they have seen the reminder and are dealing with it.
